@@ -107,3 +107,21 @@ sys_uptime(void)
   release(&tickslock);
   return xticks;
 }
+
+uint64
+sys_getidade(void)
+{
+  
+  return 2026;
+}
+
+uint64
+sys_getppid(void)
+{
+  struct proc *p = myproc(); 
+  if (p->parent != 0) {
+    return p->parent->pid; 
+  }
+  
+  return 1;
+}
