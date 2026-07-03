@@ -109,13 +109,6 @@ sys_uptime(void)
 }
 
 uint64
-sys_getidade(void)
-{
-  
-  return 2026;
-}
-
-uint64
 sys_getppid(void)
 {
   struct proc *p = myproc(); 
